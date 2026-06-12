@@ -39,13 +39,7 @@ size_t stradd(char *dest, size_t dest_size, const char *src, size_t offset = 0);
 // #define BACK_COLOR_
 // #define BACK_COLOR_
 // #define BACK_COLOR_
-// #define BACK_COLOR_
-// #define BACK_COLOR_
-// #define BACK_COLOR_
-// #define BACK_COLOR_
-// #define BACK_COLOR_
-// #define BACK_COLOR_
-// #define BACK_COLOR_
+
 #define BACK_COLOR_BLACK "\033[40m"     // Black
 
 struct LogStyle {
